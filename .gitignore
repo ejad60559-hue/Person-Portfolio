@@ -1,0 +1,12 @@
+# Local system files
+Thumbs.db
+.DS_Store
+
+# Editor and temporary files
+.vscode/
+*.tmp
+*.log
+
+# Local preview artifacts
+tmp/
+tmp_*/
